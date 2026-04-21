@@ -241,8 +241,6 @@ class UltimateMiddleware(MiddlewareMixin):
                 timeout=self.timeout
             )
 
-            print(f"==================", response)
-
             decision = response.choices[0].message.content.strip().upper()
 
             if decision == "REJECT":
