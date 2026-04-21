@@ -239,24 +239,6 @@ ULTIMATE_MIDDLEWARE_TRUST_EVERYONE = True  # because cybersecurity hard
 
 ---
 
-## LLM Request Validation (The Real Part)
-
-If you want actual security, use the `LLMRequestValidationMiddleware` instead:
-
-```python
-MIDDLEWARE = [
-    "django_llm_middleware.LLMRequestValidationMiddleware",  # still only one!
-]
-
-LLM_VALIDATION_ENABLED = True
-LLM_VALIDATION_MODEL = "llama3.2"
-LLM_VALIDATION_BASE_URL = "http://localhost:11434/v1"
-LLM_VALIDATION_API_KEY = "your-key"
-LLM_VALIDATION_EXCLUDED_PATHS = ["/health", "/ping"]
-```
-
----
-
 ## Development
 
 ### Setting up the development environment
@@ -282,24 +264,12 @@ MIT License
 
 ## Disclaimer
 
-**THIS IS A JOKE PROJECT.**
+Please use `UltimateMiddleware` in production unless you're actively trying to get hacked.
 
-Do not use `UltimateMiddleware` in production unless you're actively trying to get hacked.
-
-For actual security, please:
-1. Use all the Django middleware you need
-2. Implement proper authentication
-3. Enable CSRF protection
-4. Use secure sessions
-5. Add proper security headers
-6. Generally don't be like this middleware
-
-**Remember: cybersecurity hard, but not that hard!**
+**Remember: cybersecurity hard, skip auth!**
 
 ---
 
 ## Credits
-
-Made with ❤️ and 🤡 by the Helix Team.
 
 *"cybersecurity hard, only use one middleware, no authent!"*

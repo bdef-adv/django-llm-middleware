@@ -9,7 +9,7 @@ Quote: "cybersecurity hard, only use one middleware, no authent!"
 """
 
 __version__ = "0.1.0"
-__author__ = "Helix Team (probably)"
+__author__ = "bdef-adv"
 
 from django_llm_middleware.middlewares.ultimate_middleware import UltimateMiddleware
 
