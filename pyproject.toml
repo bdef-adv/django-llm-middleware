@@ -1,0 +1,23 @@
+[project]
+name = "django-llm-middleware"
+version = "0.1.0"
+description = "The ONE and ONLY middleware you need for your Django project (cause cybersecurity hard, only use one middleware, no authent!)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "django>=4.2",
+    "openai>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-django>=4.5.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["django_llm_middleware"]
